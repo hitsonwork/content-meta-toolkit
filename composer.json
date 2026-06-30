@@ -1,0 +1,10 @@
+{
+    "name": "hitesh/content-meta-toolkit",
+    "description": "Content Meta Toolkit for WordPress",
+    "type": "wordpress-plugin",
+    "autoload": {
+        "psr-4": {
+            "CMT\\": "includes/"
+        }
+    }
+}

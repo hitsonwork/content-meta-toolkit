@@ -1,0 +1,89 @@
+.wrap h1 {
+    margin-bottom: 24px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Settings Table
+|--------------------------------------------------------------------------
+*/
+
+.form-table th {
+    width: 240px;
+    font-weight: 600;
+    vertical-align: top;
+    padding-top: 22px;
+}
+
+.form-table td {
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+.form-table tr {
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.form-table tr:last-child {
+    border-bottom: 0;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Inputs
+|--------------------------------------------------------------------------
+*/
+
+.form-table input[type="text"],
+.form-table input[type="number"],
+.form-table select {
+    min-width: 260px;
+}
+
+.form-table p {
+    margin: 0 0 14px;
+}
+
+.form-table p:last-child {
+    margin-bottom: 0;
+}
+
+.form-table strong {
+    font-size: 13px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Conditional Settings
+|--------------------------------------------------------------------------
+*/
+
+.cmt-settings-fields {
+    margin-top: 16px;
+    margin-left: 24px;
+    padding: 16px 0 4px 18px;
+    border-left: 3px solid #dcdcde;
+}
+
+.cmt-settings-fields.is-hidden {
+    display: none;
+}
+
+.cmt-settings-fields p:first-child {
+    margin-top: 0;
+}
+
+.cmt-settings-fields .description {
+    margin-top: 4px;
+    color: #646970;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Submit Button
+|--------------------------------------------------------------------------
+*/
+
+.submit {
+    margin-top: 24px;
+}

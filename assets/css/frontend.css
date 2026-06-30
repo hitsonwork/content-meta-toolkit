@@ -1,0 +1,201 @@
+.cmt-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin: 0 0 24px;
+	padding: 12px 0;
+	font-size: 14px;
+	border-bottom: 1px solid #e2e4e7;
+}
+
+.cmt-item {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	color: #50575e;
+}
+
+.cmt-copy-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 6px 12px;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+	background: #fff;
+	color: #1d2327;
+	cursor: pointer;
+	font-size: 13px;
+	transition: background .2s ease, border-color .2s ease;
+}
+
+.cmt-copy-link:hover {
+	background: #f6f7f7;
+	border-color: #8c8f94;
+}
+
+.cmt-copy-link:focus {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+#cmt-progress-bar {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 0;
+	height: 4px;
+	background: #2271b1;
+	z-index: 999999;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Table of Contents
+|--------------------------------------------------------------------------
+*/
+
+.cmt-toc {
+	margin: 0 0 30px;
+	padding: 20px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.cmt-toc-title {
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.cmt-toc-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.cmt-toc li {
+	margin: 8px 0;
+	line-height: 1.6;
+}
+
+.cmt-toc a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.cmt-toc a:hover,
+.cmt-toc a:focus {
+	color: #2271b1;
+	text-decoration: underline;
+}
+
+.cmt-toc ul,
+.cmt-toc ol {
+	margin-top: 6px;
+	padding-left: 20px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Anchor Links
+|--------------------------------------------------------------------------
+*/
+
+.cmt-anchor-link {
+	margin-left: 8px;
+	text-decoration: none;
+	opacity: 0;
+	font-size: 14px;
+	transition: opacity .2s ease;
+}
+
+h2:hover .cmt-anchor-link,
+h3:hover .cmt-anchor-link,
+h4:hover .cmt-anchor-link,
+h2:focus-within .cmt-anchor-link,
+h3:focus-within .cmt-anchor-link,
+h4:focus-within .cmt-anchor-link {
+	opacity: 1;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Mobile
+|--------------------------------------------------------------------------
+*/
+
+@media (max-width: 782px) {
+
+	.cmt-meta {
+		gap: 10px;
+	}
+
+	.cmt-toc {
+		padding: 16px;
+	}
+
+	.cmt-h3 {
+		padding-left: 16px;
+	}
+
+	.cmt-h4 {
+		padding-left: 32px;
+	}
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+.cmt-toc a.is-active {
+	color: #2271b1;
+	font-weight: 600;
+	text-decoration: underline;
+}
+
+/*
+|--------------------------------------------------------------------------
+| TOC Toggle
+|--------------------------------------------------------------------------
+*/
+
+.cmt-toc-header{
+
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	margin-bottom:16px;
+
+}
+
+.cmt-toc-title{
+
+	font-size:20px;
+	font-weight:600;
+
+}
+
+.cmt-toc-toggle{
+
+	background:none;
+	border:0;
+	cursor:pointer;
+	font-size:24px;
+	line-height:1;
+
+}
+
+.cmt-toc-body{
+
+	overflow:hidden;
+
+}
+
+.cmt-toc-body.is-collapsed{
+
+	display:none;
+
+}
