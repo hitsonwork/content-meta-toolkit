@@ -2,12 +2,14 @@
 /**
  * Plugin Name: Content Meta Toolkit
  * Plugin URI: https://wordpress.org/plugins/content-meta-toolkit
- * Description: Add reading time, last updated date, post views, freshness indicators, progress bar, copy link functionality and heading anchors.
+ * Description: Enhance your WordPress content with Reading Time, Table of Contents, Post Views, Progress Bar, Anchor Links, Copy Link, Freshness Indicator, and Last Updated metadata.
  * Version: 1.0.0
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: Hitesh Sharma
+ * Author URI: https://github.com/YOUR_GITHUB_USERNAME
  * License: GPL v2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: content-meta-toolkit
  * Domain Path: /languages
  */
@@ -30,11 +32,8 @@ if ( file_exists( CMT_PLUGIN_PATH . 'vendor/autoload.php' ) ) {
 }
 
 /**
- * Fallback loader during development.
+ * Bootstrap plugin.
  */
 require_once CMT_PLUGIN_PATH . 'includes/Core/Plugin.php';
 
-/**
- * Bootstrap plugin.
- */
 \CMT\Core\Plugin::instance();

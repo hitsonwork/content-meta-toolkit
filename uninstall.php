@@ -24,8 +24,11 @@ delete_option( 'cmt_settings' );
 global $wpdb;
 
 $wpdb->query(
-	"
-	DELETE FROM {$wpdb->postmeta}
-	WHERE meta_key = '_cmt_post_views'
-	"
+	$wpdb->prepare(
+		"
+		DELETE FROM {$wpdb->postmeta}
+		WHERE meta_key = %s
+		",
+		'_cmt_post_views'
+	)
 );

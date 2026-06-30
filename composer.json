@@ -1,10 +1,20 @@
 {
     "name": "hitesh/content-meta-toolkit",
-    "description": "Content Meta Toolkit for WordPress",
+    "description": "Lightweight WordPress plugin for Reading Time, Table of Contents, Post Views, Progress Bar, Anchor Links, Copy Link, Freshness Indicator and Last Updated metadata.",
     "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Hitesh Sharma"
+        }
+    ],
     "autoload": {
         "psr-4": {
             "CMT\\": "includes/"
         }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
     }
 }

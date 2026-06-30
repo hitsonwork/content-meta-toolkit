@@ -9,15 +9,15 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Add modern content enhancements to your WordPress posts including Reading Time, Table of Contents, Post Views, Last Updated, Progress Bar, Anchor Links, Copy Link, and Freshness Indicator.
+Enhance your WordPress content with Reading Time, Table of Contents, Post Views, Progress Bar, Anchor Links, Copy Link, Freshness Indicator, and Last Updated metadata—all in one lightweight plugin.
 
 == Description ==
 
 Content Meta Toolkit is a lightweight WordPress plugin that enhances your posts with useful content metadata and navigation features.
 
-Unlike large all-in-one plugins, Content Meta Toolkit focuses only on content enhancements while keeping performance fast and configuration simple.
+Content Meta Toolkit focuses on lightweight content enhancements without adding unnecessary complexity. Enable only the features you need while keeping your site fast and easy to manage.
 
-Features include:
+Core features:
 
 * Reading Time
 * Table of Contents
@@ -31,6 +31,16 @@ Features include:
 * Multiple display options
 * Clean and lightweight code
 * Translation ready
+
+== Why choose Content Meta Toolkit? ==
+
+* Lightweight and performance-focused
+* Enable only the features you need
+* No page builders required
+* Native WordPress settings interface
+* Translation ready
+* Clean, developer-friendly code
+* Designed for modern WordPress sites
 
 == Features ==
 
@@ -105,30 +115,35 @@ No. The plugin loads only the assets required for enabled features and is design
 
 Yes.
 
+= Does it work with Classic Editor and Block Editor? =
+
+Yes. The plugin works with both editors because it enhances the frontend output.
+
+= Can I disable individual features? =
+
+Yes. Every feature has its own enable/disable option in the settings page.
+
 == Screenshots ==
 
 1. Plugin settings page
 2. Reading Time
 3. Table of Contents
 4. Progress Bar
-5. Freshness Indicator
-6. Copy Link button
-7. Anchor Links
-8. Post Views
+5. Anchor Links
+6. All Enabled
 
 == Changelog ==
 
 = 1.0.0 =
 
-* Initial public release
-* Reading Time
-* Table of Contents
-* Post Views
-* Last Updated
-* Freshness Indicator
-* Reading Progress Bar
-* Copy Link
-* Anchor Links
+* Added Reading Time.
+* Added Table of Contents.
+* Added Post Views.
+* Added Last Updated metadata.
+* Added Freshness Indicator.
+* Added Reading Progress Bar.
+* Added Copy Link button.
+* Added Heading Anchor Links.
 
 == Upgrade Notice ==
 

@@ -2,11 +2,6 @@
 
 namespace CMT\Core;
 
-use CMT\Core\Settings;
-use CMT\Core\Assets;
-use CMT\Core\Frontend;
-use CMT\Core\Ajax;
-
 defined( 'ABSPATH' ) || exit;
 
 class Plugin {
@@ -88,8 +83,10 @@ class Plugin {
 
         $settings = sprintf(
             '<a href="%s">%s</a>',
-            admin_url(
-                'options-general.php?page=content-meta-toolkit'
+            esc_url(
+                admin_url(
+                    'options-general.php?page=content-meta-toolkit'
+                )
             ),
             esc_html__(
                 'Settings',

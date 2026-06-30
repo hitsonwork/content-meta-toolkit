@@ -21,6 +21,31 @@ class ComposerStaticInit1b974dfbd1363bbd3087eed20e85d0df
     );
 
     public static $classMap = array (
+        'CMT\\Admin\\SettingsSanitizer' => __DIR__ . '/../..' . '/includes/Admin/SettingsSanitizer.php',
+        'CMT\\Admin\\Settings\\AnchorLinks' => __DIR__ . '/../..' . '/includes/Admin/Settings/AnchorLinks.php',
+        'CMT\\Admin\\Settings\\CopyLink' => __DIR__ . '/../..' . '/includes/Admin/Settings/CopyLink.php',
+        'CMT\\Admin\\Settings\\Freshness' => __DIR__ . '/../..' . '/includes/Admin/Settings/Freshness.php',
+        'CMT\\Admin\\Settings\\LastUpdated' => __DIR__ . '/../..' . '/includes/Admin/Settings/LastUpdated.php',
+        'CMT\\Admin\\Settings\\ProgressBar' => __DIR__ . '/../..' . '/includes/Admin/Settings/ProgressBar.php',
+        'CMT\\Admin\\Settings\\ReadingTime' => __DIR__ . '/../..' . '/includes/Admin/Settings/ReadingTime.php',
+        'CMT\\Admin\\Settings\\TOC' => __DIR__ . '/../..' . '/includes/Admin/Settings/TOC.php',
+        'CMT\\Admin\\Settings\\Views' => __DIR__ . '/../..' . '/includes/Admin/Settings/Views.php',
+        'CMT\\Content\\HeadingProcessor' => __DIR__ . '/../..' . '/includes/Content/HeadingProcessor.php',
+        'CMT\\Core\\Ajax' => __DIR__ . '/../..' . '/includes/Core/Ajax.php',
+        'CMT\\Core\\Assets' => __DIR__ . '/../..' . '/includes/Core/Assets.php',
+        'CMT\\Core\\Frontend' => __DIR__ . '/../..' . '/includes/Core/Frontend.php',
+        'CMT\\Core\\HeadingParser' => __DIR__ . '/../..' . '/includes/Core/HeadingParser.php',
+        'CMT\\Core\\MetaRenderer' => __DIR__ . '/../..' . '/includes/Core/MetaRenderer.php',
+        'CMT\\Core\\OptionManager' => __DIR__ . '/../..' . '/includes/Core/OptionManager.php',
+        'CMT\\Core\\Plugin' => __DIR__ . '/../..' . '/includes/Core/Plugin.php',
+        'CMT\\Core\\Settings' => __DIR__ . '/../..' . '/includes/Core/Settings.php',
+        'CMT\\Features\\CopyLink\\CopyLink' => __DIR__ . '/../..' . '/includes/Features/CopyLink/CopyLink.php',
+        'CMT\\Features\\Freshness\\Freshness' => __DIR__ . '/../..' . '/includes/Features/Freshness/Freshness.php',
+        'CMT\\Features\\LastUpdated\\LastUpdated' => __DIR__ . '/../..' . '/includes/Features/LastUpdated/LastUpdated.php',
+        'CMT\\Features\\ProgressBar\\ProgressBar' => __DIR__ . '/../..' . '/includes/Features/ProgressBar/ProgressBar.php',
+        'CMT\\Features\\ReadingTime\\ReadingTime' => __DIR__ . '/../..' . '/includes/Features/ReadingTime/ReadingTime.php',
+        'CMT\\Features\\TOC\\TOC' => __DIR__ . '/../..' . '/includes/Features/TOC/TOC.php',
+        'CMT\\Features\\Views\\Views' => __DIR__ . '/../..' . '/includes/Features/Views/Views.php',
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
     );
 
